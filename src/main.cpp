@@ -3,14 +3,12 @@
 #include "graphics.hpp"
 
 int main() {
-   static_array<bool, 100> bools;
-   for (auto index : bools.indices()) {
-      bools[index] = true;
-   }
-
-   /*
    window window;
-   while (window.is_open()) {
+   input input;
+
+   while (window.update(input)) {
+      if (input.is_key_pressed(key::space)) {
+      }
 
       // Draw a set of sprites:
       {
@@ -18,5 +16,4 @@ int main() {
          scoped_draw_commands.draw_sprite();
       }
    }
-   */
 }
